@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+output.yaml
+examples/*.yaml
+*.tmp
+
