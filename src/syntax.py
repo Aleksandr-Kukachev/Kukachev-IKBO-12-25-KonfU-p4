@@ -98,7 +98,8 @@ def expression_rule():
     word = pp.Regex(
         rf"(?:pow\(\)|max\(\)|\+|{NAME}){TOKEN_END}"
     ).set_parse_action(parse_word)
-    expression = pp.Suppress("?{") - (number | word)[1:] - pp.Suppress("}")
+    operands = pp.OneOrMore(number | word)
+    expression = pp.Suppress("?{") - operands - pp.Suppress("}")
     return expression.set_parse_action(parse_expression)
 
 
