@@ -98,9 +98,9 @@ python -m src --input examples/web.conf --output output.yaml
 | `src/compiler.py` | `evaluate_expression` вычисляет выражение, `evaluate_table` обрабатывает вложенный словарь. |
 | `src/compiler.py` | `evaluate` вычисляет значение узла, `compile_config` выполняет полный перевод в YAML. |
 | `src/compiler.py` | Конструктор `CompileError` вычисляет строку и столбец для диагностики. |
-| `src/yaml_output.py` | `render_number` форматирует число, `yaml_lines` формирует строки, `render_yaml` собирает YAML. |
+| `src/yaml_output.py` | `render_number` форматирует число, `yaml_lines` строит строки, `render_yaml` собирает YAML. |
 | `src/__main__.py` | `parse_arguments` читает ключи CLI, `write_output` заменяет файл после записи во временный файл. |
-| `src/__main__.py` | `convert_file` проверяет пути и переводит файл, `main` выводит ошибки и возвращает код завершения. |
+| `src/__main__.py` | `convert_file` проверяет пути и переводит файл, `main` выводит ошибки и код завершения. |
 
 ## Примеры конфигураций
 

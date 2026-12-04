@@ -19,9 +19,11 @@ class CompileError(ValueError):
     """Ошибка исходного текста с привязкой к строке и столбцу."""
 
     def __init__(self, source, offset, message):
+        """Вычислить координаты ошибки и сформировать сообщение."""
         self.line = pp.lineno(offset, source)
         self.column = pp.col(offset, source)
-        super().__init__(f"строка {self.line}, столбец {self.column}: {message}")
+        location = f"строка {self.line}, столбец {self.column}"
+        super().__init__(f"{location}: {message}")
 
 
 def number_value(node, source):
